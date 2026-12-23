@@ -21,7 +21,7 @@ bit 8 or byte=>1=>01100001 machine code
 
 
 
-
+.
 
 
 
