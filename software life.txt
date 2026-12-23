@@ -1,0 +1,13 @@
+software lifecycle
+=> instagram=> click =>login or register=>
+ home page=>see reel,like,command,
+share=> upload photo and videos also
+gather requirements =>1
+social media
+design => ui/ux =>
+website =>front(html,css ,js) ,backend(java) ,database(MySQL)
+development=> frontend => frontend team, backendteam,database team
+testing=> automatic testing
+deployment=>cloud engineer
+
+maintaince=> development 
