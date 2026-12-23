@@ -1,0 +1,29 @@
+how to work code in your computer or machine
+
+
+javascript =>console.log(10+10); //20
+
+
+
+01=>bit code or byte code
+assemble language=> low level language
+c=>low level langauge
+C++=>low level
+java=>high level
+JavaScript=> high level programming 
+python=>high level programming
+
+
+// human code how to change machine
+a=>human code
+assci=> 97
+bit 8 or byte=>1=>01100001 machine code
+
+
+
+
+
+
+
+
+
