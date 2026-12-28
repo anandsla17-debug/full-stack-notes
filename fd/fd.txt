@@ -1,0 +1,11 @@
+frontend =>backend=>database
+frontend
+html=>hypertext markup language =>
+html=> rootend
+head=> title,icon,css,js'
+body=>content in side of html page
+
+block element =>it will be take full width
+inline element=> it will take what space need it will take
+CSS
+js
