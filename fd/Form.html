@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Form</title>
+</head>
+<body>
+    <center>
+    <form action="Resgister.html" method="get">
+        <table >
+            <tr>
+                <th colspan="2">Doctor Appointment Form</th>
+            </tr>
+            <tr>
+                <th>
+                   <label> Name:</label>
+                </th>
+                <td>
+                    <input type="text" placeholder="Enter your name" required>
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>Age:</label>
+                </th>
+                <td>
+                    <input min="1" max="18" style="width: 162px;" type="number" placeholder="Enter your age">
+                </td>
+
+            </tr>
+            <tr>
+                <th>
+                    <label>time:</label>
+                </th>
+                <td>
+                    <input type="time" value="02:45">
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>Date:</label>
+                </th>
+                <td>
+                    <input min="2026-12-29" max="2027-12-29" value="2026-12-29" type="date" placeholder="Enter your Date">
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>Gmail:</label>
+                </th>
+                <td>
+                    <input  type="email" placeholder="Enter your Gmail"
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>problem</label>
+                </th>
+                <td>
+                    <select name="problem">
+                        <option value="-">select option</option>
+                        <option value="today">today</option>
+                        <option value="2 days ago">2 days ago</option>
+                        <option value="2 days ago">more than 2 days</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>gender:</label></th>
+                    <td>
+                        <input name="gender" value="male" type="radio">
+                        <span>male</span>
+                        <input name="gender" value="female" type="radio">
+                        <span>female</span>
+                    </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>Appointment</label>
+                </th>
+                <td>
+                    <input type="checkbox" name="Appointment" value=""first> 
+                    <span>first</span>
+                    <input type="checkbox" name="Appointment" value="second">
+                    <span>second</span>
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>feedback:</label>
+                </th>
+                <td>
+                    <textarea rows="6" cols="30" placeholder="enter your feedback"></textarea>
+                </td>
+                
+            </tr>
+            <tr>
+                <th>
+                    <label>Color:</label>
+                </th>
+                <td>
+                    <input type="color" value="green">
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>Previous record: </label>
+                </th>
+                <td>
+                    <input type="file" accept=".txt,.jpg,.html">
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>url:</label>
+                </th>
+                <td>
+                    <input type="url" placeholder="Enter url">
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>rating</label>
+                </th>
+                <td>
+                    <input type="range" min="1" max="10"  value="5" oninput="this.nextElementSibling.value=this.value">
+                    <output>0</output>
+                </td>
+            </tr>
+            <tr>
+                <td >
+                   
+ <button type="submit">Submit</button>
+                   
+                   
+                </td>
+                <td>
+                    <button type="reset">Result</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+    </center>
+</body>
+</html>
