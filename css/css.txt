@@ -1,0 +1,6 @@
+css=> inline =>style=>attribute
+=>internal=>style 
+=>external =>style.css 
+apply particular tag=> use inline
+use particular html page=> use inline
+use all html or need html=>use external
