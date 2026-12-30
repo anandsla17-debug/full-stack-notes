@@ -1,0 +1,5 @@
+two type of tag in html
+=>semantic tag 
+it will be give some meaning  in your html 
+
+=>not semantic tag  =>div ,span it do provide any meaning
