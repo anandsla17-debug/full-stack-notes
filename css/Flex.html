@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        p{
+            background-color: aqua;
+            width: 100px;
+        }
+        .flex-class{
+            display: flex;
+            flex-direction: row;
+            height: 300px;
+        gap:1px;
+            border: 2px solid black;
+            justify-content:center ; 
+            /* row=> left to right ,col=>top to bottom */
+            align-items: center;
+            flex-wrap: wrap-reverse;
+            /* row=>top to bottom  ,col=>left to right*/
+        }
+        *{
+            margin: 0px;
+        }
+#box1{
+order: 3;
+flex-grow: 1;
+flex-shrink: 1;
+}
+#box2{
+order:2;
+flex-grow: 1;
+flex-shrink: 3;
+}
+#box3{
+order:5;
+flex-grow: 2;
+flex-shrink: 1;
+}
+#box4{
+order:4;
+flex-grow: 3;
+flex-shrink: 2;
+}
+#box5{
+order:1;
+flex-grow: 1;
+flex-shrink: 1;
+}
+    </style>
+</head>
+<body>
+<div class="flex-class"><!--parent tag -->
+    <p id="box1">1</p>
+    <p id="box2">2</p>
+    <p id="box3">3</p>
+    <p id="box4">4</p>
+    <p id="box5">5</p>
+</div>
+</body>
+</html>
