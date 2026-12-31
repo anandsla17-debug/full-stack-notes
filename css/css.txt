@@ -4,3 +4,7 @@ css=> inline =>style=>attribute
 apply particular tag=> use inline
 use particular html page=> use inline
 use all html or need html=>use external
+
+
+
+display => inline,block,inline-block,flex,grid,none
